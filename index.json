@@ -1,8 +1,233 @@
 [
   {
+    "id": "bc-en-k",
+    "name": "BC - Kindergarten English (partial comments)",
+    "description": "BC Kindergarten English: Tentative template awaiting verification and more tailored comments.",
+    "hasSubjectComments": "partial",
+    "url": "https://raw.githubusercontent.com/silverlabstudios/reporting-templates/main/bc/bc-en-k.json"
+  },
+  {
+    "id": "bc-en-k-1",
+    "name": "BC - Grade K/1 English (partial comments)",
+    "description": "BC Grade K/1 English: Tentative template awaiting verification and more tailored comments.",
+    "hasSubjectComments": "partial",
+    "url": "https://raw.githubusercontent.com/silverlabstudios/reporting-templates/main/bc/bc-en-k-1.json"
+  },
+  {
+    "id": "bc-en-1",
+    "name": "BC - Grade 1 English (partial comments)",
+    "description": "BC Grade 1 English: Tentative template awaiting verification and more tailored comments.",
+    "hasSubjectComments": "partial",
+    "url": "https://raw.githubusercontent.com/silverlabstudios/reporting-templates/main/bc/bc-en-1.json"
+  },
+  {
+    "id": "bc-en-1-2",
+    "name": "BC - Grade 1/2 English (partial comments)",
+    "description": "BC Grade 1/2 English: Tentative template awaiting verification and more tailored comments.",
+    "hasSubjectComments": "partial",
+    "url": "https://raw.githubusercontent.com/silverlabstudios/reporting-templates/main/bc/bc-en-1-2.json"
+  },
+  {
+    "id": "bc-en-2",
+    "name": "BC - Grade 2 English (partial comments)",
+    "description": "BC Grade 2 English: Tentative template awaiting verification and more tailored comments.",
+    "hasSubjectComments": "partial",
+    "url": "https://raw.githubusercontent.com/silverlabstudios/reporting-templates/main/bc/bc-en-2.json"
+  },
+  {
+    "id": "bc-en-2-3",
+    "name": "BC - Grade 2/3 English (partial comments)",
+    "description": "BC Grade 2/3 English: Tentative template awaiting verification and more tailored comments.",
+    "hasSubjectComments": "partial",
+    "url": "https://raw.githubusercontent.com/silverlabstudios/reporting-templates/main/bc/bc-en-2-3.json"
+  },
+  {
+    "id": "bc-en-3",
+    "name": "BC - Grade 3 English (partial comments)",
+    "description": "BC Grade 3 English: Tentative template awaiting verification and more tailored comments.",
+    "hasSubjectComments": "partial",
+    "url": "https://raw.githubusercontent.com/silverlabstudios/reporting-templates/main/bc/bc-en-3.json"
+  },
+  {
+    "id": "bc-en-3-4",
+    "name": "BC - Grade 3/4 English (partial comments)",
+    "description": "BC Grade 3/4 English: Tentative template awaiting verification and more tailored comments.",
+    "hasSubjectComments": "partial",
+    "url": "https://raw.githubusercontent.com/silverlabstudios/reporting-templates/main/bc/bc-en-3-4.json"
+  },
+  {
+    "id": "bc-en-4",
+    "name": "BC - Grade 4 English",
+    "description": "BC Grade 4 English: Tentative template awaiting verification.",
+    "hasSubjectComments": "full",
+    "url": "https://raw.githubusercontent.com/silverlabstudios/reporting-templates/main/bc/bc-en-4.json"
+  },
+  {
+    "id": "bc-en-4-5",
+    "name": "BC - Grade 4/5 English (partial comments)",
+    "description": "BC Grade 4/5 English: Tentative template awaiting verification and more tailored comments.",
+    "hasSubjectComments": "partial",
+    "url": "https://raw.githubusercontent.com/silverlabstudios/reporting-templates/main/bc/bc-en-4-5.json"
+  },
+  {
+    "id": "bc-en-5",
+    "name": "BC - Grade 5 English (partial comments)",
+    "description": "BC Grade 5 English: Tentative template awaiting verification and more tailored comments.",
+    "hasSubjectComments": "partial",
+    "url": "https://raw.githubusercontent.com/silverlabstudios/reporting-templates/main/bc/bc-en-5.json"
+  },
+  {
+    "id": "bc-en-5-6",
+    "name": "BC - Grade 5/6 English (partial comments)",
+    "description": "BC Grade 5/6 English: Tentative template awaiting verification and more tailored comments.",
+    "hasSubjectComments": "partial",
+    "url": "https://raw.githubusercontent.com/silverlabstudios/reporting-templates/main/bc/bc-en-5-6.json"
+  },
+  {
+    "id": "bc-en-6",
+    "name": "BC - Grade 6 English (partial comments)",
+    "description": "BC Grade 6 English: Tentative template awaiting verification and more tailored comments.",
+    "hasSubjectComments": "partial",
+    "url": "https://raw.githubusercontent.com/silverlabstudios/reporting-templates/main/bc/bc-en-6.json"
+  },
+  {
+    "id": "bc-en-6-7",
+    "name": "BC - Grade 6/7 English (partial comments)",
+    "description": "BC Grade 6/7 English: Tentative template awaiting verification and more tailored comments.",
+    "hasSubjectComments": "partial",
+    "url": "https://raw.githubusercontent.com/silverlabstudios/reporting-templates/main/bc/bc-en-6-7.json"
+  },
+  {
+    "id": "bc-en-7",
+    "name": "BC - Grade 7 English (partial comments)",
+    "description": "BC Grade 7 English: Tentative template awaiting verification and more tailored comments.",
+    "hasSubjectComments": "partial",
+    "url": "https://raw.githubusercontent.com/silverlabstudios/reporting-templates/main/bc/bc-en-7.json"
+  },
+  {
+    "id": "bc-fi-k",
+    "name": "BC - Kindergarten French Immersion (partial comments)",
+    "description": "BC Kindergarten French Immersion: Tentative template awaiting verification and more tailored comments.",
+    "hasSubjectComments": "partial",
+    "url": "https://raw.githubusercontent.com/silverlabstudios/reporting-templates/main/bc/bc-fi-k.json"
+  },
+  {
+    "id": "bc-fi-k-1",
+    "name": "BC - Grade K/1 French Immersion (partial comments)",
+    "description": "BC Grade K/1 French Immersion: Tentative template awaiting verification and more tailored comments.",
+    "hasSubjectComments": "partial",
+    "url": "https://raw.githubusercontent.com/silverlabstudios/reporting-templates/main/bc/bc-fi-k-1.json"
+  },
+  {
+    "id": "bc-fi-1",
+    "name": "BC - Grade 1 French Immersion (partial comments)",
+    "description": "BC Grade 1 French Immersion: Tentative template awaiting verification and more tailored comments.",
+    "hasSubjectComments": "partial",
+    "url": "https://raw.githubusercontent.com/silverlabstudios/reporting-templates/main/bc/bc-fi-1.json"
+  },
+  {
+    "id": "bc-fi-1-2",
+    "name": "BC - Grade 1/2 French Immersion (partial comments)",
+    "description": "BC Grade 1/2 French Immersion: Tentative template awaiting verification and more tailored comments.",
+    "hasSubjectComments": "partial",
+    "url": "https://raw.githubusercontent.com/silverlabstudios/reporting-templates/main/bc/bc-fi-1-2.json"
+  },
+  {
+    "id": "bc-fi-2",
+    "name": "BC - Grade 2 French Immersion (partial comments)",
+    "description": "BC Grade 2 French Immersion: Tentative template awaiting verification and more tailored comments.",
+    "hasSubjectComments": "partial",
+    "url": "https://raw.githubusercontent.com/silverlabstudios/reporting-templates/main/bc/bc-fi-2.json"
+  },
+  {
+    "id": "bc-fi-2-3",
+    "name": "BC - Grade 2/3 French Immersion (partial comments)",
+    "description": "BC Grade 2/3 French Immersion: Tentative template awaiting verification and more tailored comments.",
+    "hasSubjectComments": "partial",
+    "url": "https://raw.githubusercontent.com/silverlabstudios/reporting-templates/main/bc/bc-fi-2-3.json"
+  },
+  {
+    "id": "bc-fi-3",
+    "name": "BC - Grade 3 French Immersion (partial comments)",
+    "description": "BC Grade 3 French Immersion: Tentative template awaiting verification and more tailored comments.",
+    "hasSubjectComments": "partial",
+    "url": "https://raw.githubusercontent.com/silverlabstudios/reporting-templates/main/bc/bc-fi-3.json"
+  },
+  {
+    "id": "bc-fi-3-4",
+    "name": "BC - Grade 3/4 French Immersion (partial comments)",
+    "description": "BC Grade 3/4 French Immersion: Tentative template awaiting verification and more tailored comments.",
+    "hasSubjectComments": "partial",
+    "url": "https://raw.githubusercontent.com/silverlabstudios/reporting-templates/main/bc/bc-fi-3-4.json"
+  },
+  {
+    "id": "bc-fi-4",
+    "name": "BC - Grade 4 French Immersion",
+    "description": "BC Grade 4 French Immersion: Tentative template awaiting verification.",
+    "hasSubjectComments": "full",
+    "url": "https://raw.githubusercontent.com/silverlabstudios/reporting-templates/main/bc/bc-fi-4.json"
+  },
+  {
     "id": "bc-g45-french",
     "name": "BC - Grade 4/5 French Immersion",
     "description": "BC Grade 4/5 French Immersion: Core Competencies dropdowns plus topics and proficiency-scale comments for every subject, all three terms.",
+    "hasSubjectComments": "full",
     "url": "https://raw.githubusercontent.com/silverlabstudios/reporting-templates/main/bc-g45-french.json"
+  },
+  {
+    "id": "bc-fi-5",
+    "name": "BC - Grade 5 French Immersion",
+    "description": "BC Grade 5 French Immersion: Tentative template awaiting verification.",
+    "hasSubjectComments": "full",
+    "url": "https://raw.githubusercontent.com/silverlabstudios/reporting-templates/main/bc/bc-fi-5.json"
+  },
+  {
+    "id": "bc-fi-5-6",
+    "name": "BC - Grade 5/6 French Immersion (partial comments)",
+    "description": "BC Grade 5/6 French Immersion: Tentative template awaiting verification and more tailored comments.",
+    "hasSubjectComments": "partial",
+    "url": "https://raw.githubusercontent.com/silverlabstudios/reporting-templates/main/bc/bc-fi-5-6.json"
+  },
+  {
+    "id": "bc-fi-6",
+    "name": "BC - Grade 6 French Immersion (partial comments)",
+    "description": "BC Grade 6 French Immersion: Tentative template awaiting verification and more tailored comments.",
+    "hasSubjectComments": "partial",
+    "url": "https://raw.githubusercontent.com/silverlabstudios/reporting-templates/main/bc/bc-fi-6.json"
+  },
+  {
+    "id": "bc-fi-6-7",
+    "name": "BC - Grade 6/7 French Immersion (partial comments)",
+    "description": "BC Grade 6/7 French Immersion: Tentative template awaiting verification and more tailored comments.",
+    "hasSubjectComments": "partial",
+    "url": "https://raw.githubusercontent.com/silverlabstudios/reporting-templates/main/bc/bc-fi-6-7.json"
+  },
+  {
+    "id": "bc-fi-7",
+    "name": "BC - Grade 7 French Immersion (partial comments)",
+    "description": "BC Grade 7 French Immersion: Tentative template awaiting verification and more tailored comments.",
+    "hasSubjectComments": "partial",
+    "url": "https://raw.githubusercontent.com/silverlabstudios/reporting-templates/main/bc/bc-fi-7.json"
+  },
+  {
+    "id": "bc-lfi-6",
+    "name": "BC - Grade 6 Late French Immersion (partial comments)",
+    "description": "BC Grade 6 Late French Immersion: Tentative template awaiting verification and more tailored comments.",
+    "hasSubjectComments": "partial",
+    "url": "https://raw.githubusercontent.com/silverlabstudios/reporting-templates/main/bc/bc-lfi-6.json"
+  },
+  {
+    "id": "bc-lfi-6-7",
+    "name": "BC - Grade 6/7 Late French Immersion (partial comments)",
+    "description": "BC Grade 6/7 Late French Immersion: Tentative template awaiting verification and more tailored comments.",
+    "hasSubjectComments": "partial",
+    "url": "https://raw.githubusercontent.com/silverlabstudios/reporting-templates/main/bc/bc-lfi-6-7.json"
+  },
+  {
+    "id": "bc-lfi-7",
+    "name": "BC - Grade 7 Late French Immersion (partial comments)",
+    "description": "BC Grade 7 Late French Immersion: Tentative template awaiting verification and more tailored comments.",
+    "hasSubjectComments": "partial",
+    "url": "https://raw.githubusercontent.com/silverlabstudios/reporting-templates/main/bc/bc-lfi-7.json"
   }
 ]

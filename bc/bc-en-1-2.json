@@ -1,0 +1,1404 @@
+{
+  "id": "bc-en-1-2",
+  "name": "BC - Grade 1/2 English (partial comments)",
+  "description": "BC Grade 1/2 English: Tentative template awaiting verification and more tailored comments.",
+  "hasSubjectComments": "partial",
+  "grades": [
+    "Grade 1",
+    "Grade 2"
+  ],
+  "terms": [
+    "Term 1",
+    "Term 2",
+    "Term 3"
+  ],
+  "marks": [
+    "Extending",
+    "Proficient",
+    "Developing",
+    "Emerging"
+  ],
+  "subjects": [
+    "Core Competencies",
+    "English Language Arts",
+    "Mathematics",
+    "Science",
+    "Social Studies",
+    "Physical and Health Education",
+    "Arts Education",
+    "Applied Design, Skills and Technologies",
+    "Career Education"
+  ],
+  "dropdowns": {
+    "Intro Comment": {
+      "All Grades": [
+        "It has been a pleasure getting to know {N} better this term, watching {x} develop both confidence and curiosity in many areas.",
+        "{N} has shown remarkable growth in both skills and attitude throughout this term, making steady progress towards {o} goals.",
+        "{N} has made an excellent start to the school year, fully engaging with new challenges and displaying a keen enthusiasm for learning.",
+        "It continues to be a joy to work with {N} as {p} consistently demonstrates a positive attitude and a willingness to contribute to class discussions.",
+        "Over this term, {N} has built strong foundations in key learning areas and developed valuable skills that will support continued success.",
+        "I have been impressed by {N}’s dedication and focus, which have helped {x} achieve significant progress both academically and personally.",
+        "{N} approaches each lesson with energy and a readiness to learn, making our classroom a richer and more vibrant learning community.",
+        "This term, {N} has consistently demonstrated resilience and enthusiasm, often extending {o} learning beyond the lesson requirements.",
+        "It has been wonderful to see {N}’s confidence grow, especially as {p} takes on new responsibilities and challenges with maturity.",
+        "{N}’s positive mindset and eagerness to participate mean that {p} plays an active role in our classroom’s success and positive culture.",
+        "Throughout this term, {N} has shown great perseverance and a strong commitment to achieving {o} personal best in all tasks.",
+        "It has been rewarding to observe {N}’s progress as {p} applies feedback constructively and continuously seeks to improve.",
+        "{N} has embraced this term’s learning opportunities with enthusiasm and has demonstrated increasing independence in completing tasks."
+      ]
+    },
+    "Character Comment #1": {
+      "All Grades": [
+        "active",
+        "adaptable",
+        "analytical",
+        "attentive",
+        "calm",
+        "cheerful",
+        "compassionate",
+        "confident",
+        "cooperative",
+        "creative",
+        "curious",
+        "dedicated",
+        "diligent",
+        "empathetic",
+        "energetic",
+        "engaged",
+        "enthusiastic",
+        "flexible",
+        "friendly",
+        "hardworking",
+        "helpful",
+        "imaginative",
+        "independent",
+        "kind-hearted",
+        "motivated",
+        "optimistic",
+        "organized",
+        "patient",
+        "persistent",
+        "perseverant",
+        "polite",
+        "quiet",
+        "reliable",
+        "resourceful",
+        "resilient",
+        "respectful",
+        "responsible",
+        "self-disciplined",
+        "social",
+        "supportive",
+        "team-oriented",
+        "thoughtful"
+      ]
+    },
+    "Character Comment #2": {
+      "All Grades": [
+        "active",
+        "adaptable",
+        "analytical",
+        "attentive",
+        "calm",
+        "cheerful",
+        "compassionate",
+        "confident",
+        "cooperative",
+        "creative",
+        "curious",
+        "dedicated",
+        "diligent",
+        "empathetic",
+        "energetic",
+        "engaged",
+        "enthusiastic",
+        "flexible",
+        "friendly",
+        "hardworking",
+        "helpful",
+        "imaginative",
+        "independent",
+        "kind-hearted",
+        "motivated",
+        "optimistic",
+        "organized",
+        "patient",
+        "persistent",
+        "perseverant",
+        "polite",
+        "quiet",
+        "reliable",
+        "resourceful",
+        "resilient",
+        "respectful",
+        "responsible",
+        "self-disciplined",
+        "social",
+        "supportive",
+        "team-oriented",
+        "thoughtful"
+      ]
+    },
+    "Character Comment #3": {
+      "All Grades": [
+        "actively participates in class activities and discussions, showing eagerness to contribute and a genuine interest in exploring new ideas.",
+        "engages confidently in lessons, consistently sharing insights that enrich class conversations and support peer learning.",
+        "gets along well with {o} peers, demonstrating respect and kindness that foster positive and cooperative relationships.",
+        "is friendly and approachable, easily building rapport with classmates and contributing to a positive classroom atmosphere.",
+        "is always willing to help {o} teacher and peers, showing generosity with time and willingness to support others whenever needed.",
+        "demonstrates a thoughtful and helpful attitude, whether assisting with tasks or offering encouragement, that benefits the whole class.",
+        "enjoys sharing {o} ideas with the class, actively expressing opinions and listening attentively to others, which promotes a rich learning environment.",
+        "articulates thoughts clearly and is eager to engage in meaningful dialogue, contributing positively to group discussions.",
+        "always has a positive attitude, approaching challenges with resilience and an open mind that inspires classmates.",
+        "embraces new learning opportunities with enthusiasm and maintains a cheerful and constructive outlook in all situations.",
+        "works well both independently and in groups, showing the ability to focus on tasks alone and collaborate effectively with others.",
+        "adapts smoothly between solo projects and team activities, contributing valuable ideas and respecting others’ perspectives throughout.",
+        "is a dependable member of our classroom community, consistently demonstrating responsibility, punctuality, and trustworthiness in all class learning opportunities.",
+        "takes ownership of personal learning and classroom roles, presenting a mature attitude that positively influences peers.",
+        "consistently puts great effort into {o} learning, showing dedication to improving, and a desire to achieve {o} best.",
+        "makes steady progress through persistence and attention to detail, approaching all tasks with commitment and care.",
+        "is very likable and social and is working towards differentiating between social time and independent learning time.",
+        "is working towards persevering through challenging learning tasks.",
+        "is learning to select appropriate learning tools to help {x} focus and sustain {o} attention during independent learning tasks."
+      ]
+    },
+    "Core Competency Closing Comments": {
+      "All Grades": [
+        "I look forward to another successful term with {N}, confident that {p} will continue to develop new skills and embrace fresh challenges with enthusiasm.",
+        "{N} has had a fantastic term—well done! Keep up the excellent work and maintain this positive momentum moving forward.",
+        "Next term, I am excited to see {N} demonstrate the full range of abilities {p} is capable of, building on the strong foundations established so far.",
+        "I eagerly anticipate being part of {N}’s ongoing learning journey and watching {x} grow intellectually and personally in the coming term.",
+        "It will be a real pleasure to continue supporting {N} as {p} explores new topics and reaches new milestones in learning next term.",
+        "I look forward to seeing {N}’s confidence blossom further, as {p} takes on new opportunities and develops a stronger sense of self-belief.",
+        "Congratulations on another successful term of learning, {N}! Your hard work and dedication have been impressive, and I am proud of all you have achieved.",
+        "Good luck with your learning next year, {N}. I am sure you will approach new experiences with the same positivity and determination you’ve shown here.",
+        "I wish {N} continued success and enjoyment in learning throughout the next academic year and beyond.",
+        "Congratulations on a successful year of learning, {N}! I wish you all the best as you move forward and look forward to hearing about your future successes.",
+        "I look forward to seeing how {N} continues to develop {o} skills and interests in the coming months, building on the strong progress made so far.",
+        "Congratulations on a successful year of learning! I wish {N} all the best next year!"
+      ]
+    }
+  },
+  "topics": {
+    "Term 1": {
+      "Core Competencies": [
+        {
+          "name": "General",
+          "showName": false
+        }
+      ],
+      "English Language Arts": [
+        {
+          "name": "General",
+          "showName": false
+        },
+        {
+          "name": "Reading",
+          "showName": true
+        },
+        {
+          "name": "Writing",
+          "showName": true
+        },
+        {
+          "name": "Oral Language",
+          "showName": true
+        },
+        {
+          "name": "Next Steps",
+          "showName": true
+        }
+      ],
+      "Mathematics": [
+        {
+          "name": "General",
+          "showName": false
+        },
+        {
+          "name": "Number Sense",
+          "showName": false
+        },
+        {
+          "name": "Computation",
+          "showName": false
+        },
+        {
+          "name": "Patterns & Algebra",
+          "showName": false
+        },
+        {
+          "name": "Measurement & Geometry",
+          "showName": false
+        },
+        {
+          "name": "Data & Financial Literacy",
+          "showName": false
+        },
+        {
+          "name": "Next Steps",
+          "showName": false
+        }
+      ],
+      "Science": [
+        {
+          "name": "General",
+          "showName": false
+        },
+        {
+          "name": "Questioning & Investigating",
+          "showName": false
+        },
+        {
+          "name": "Scientific Understanding",
+          "showName": false
+        },
+        {
+          "name": "Communicating & Applying",
+          "showName": false
+        },
+        {
+          "name": "Next Steps",
+          "showName": false
+        }
+      ],
+      "Social Studies": [
+        {
+          "name": "General",
+          "showName": false
+        },
+        {
+          "name": "Inquiry & Research",
+          "showName": false
+        },
+        {
+          "name": "Understanding Concepts",
+          "showName": false
+        },
+        {
+          "name": "Perspectives & Significance",
+          "showName": false
+        },
+        {
+          "name": "Next Steps",
+          "showName": false
+        }
+      ],
+      "Physical and Health Education": [
+        {
+          "name": "General",
+          "showName": false
+        },
+        {
+          "name": "Physical Literacy",
+          "showName": false
+        },
+        {
+          "name": "Healthy & Active Living",
+          "showName": false
+        },
+        {
+          "name": "Teamwork & Fair Play",
+          "showName": false
+        },
+        {
+          "name": "Next Steps",
+          "showName": false
+        }
+      ],
+      "Arts Education": [
+        {
+          "name": "General",
+          "showName": false
+        },
+        {
+          "name": "Creating & Exploring",
+          "showName": false
+        },
+        {
+          "name": "Reflecting & Responding",
+          "showName": false
+        },
+        {
+          "name": "Next Steps",
+          "showName": false
+        }
+      ],
+      "Applied Design, Skills and Technologies": [
+        {
+          "name": "General",
+          "showName": false
+        },
+        {
+          "name": "Design Process",
+          "showName": false
+        },
+        {
+          "name": "Skills & Collaboration",
+          "showName": false
+        },
+        {
+          "name": "Next Steps",
+          "showName": false
+        }
+      ],
+      "Career Education": [
+        {
+          "name": "General",
+          "showName": false
+        },
+        {
+          "name": "Personal Development",
+          "showName": false
+        },
+        {
+          "name": "Connections & Community",
+          "showName": false
+        },
+        {
+          "name": "Next Steps",
+          "showName": false
+        }
+      ]
+    },
+    "Term 2": {
+      "Core Competencies": [
+        {
+          "name": "General",
+          "showName": false
+        }
+      ],
+      "English Language Arts": [
+        {
+          "name": "General",
+          "showName": false
+        },
+        {
+          "name": "Reading",
+          "showName": true
+        },
+        {
+          "name": "Writing",
+          "showName": true
+        },
+        {
+          "name": "Oral Language",
+          "showName": true
+        },
+        {
+          "name": "Next Steps",
+          "showName": true
+        }
+      ],
+      "Mathematics": [
+        {
+          "name": "General",
+          "showName": false
+        },
+        {
+          "name": "Number Sense",
+          "showName": false
+        },
+        {
+          "name": "Computation",
+          "showName": false
+        },
+        {
+          "name": "Patterns & Algebra",
+          "showName": false
+        },
+        {
+          "name": "Measurement & Geometry",
+          "showName": false
+        },
+        {
+          "name": "Data & Financial Literacy",
+          "showName": false
+        },
+        {
+          "name": "Next Steps",
+          "showName": false
+        }
+      ],
+      "Science": [
+        {
+          "name": "General",
+          "showName": false
+        },
+        {
+          "name": "Questioning & Investigating",
+          "showName": false
+        },
+        {
+          "name": "Scientific Understanding",
+          "showName": false
+        },
+        {
+          "name": "Communicating & Applying",
+          "showName": false
+        },
+        {
+          "name": "Next Steps",
+          "showName": false
+        }
+      ],
+      "Social Studies": [
+        {
+          "name": "General",
+          "showName": false
+        },
+        {
+          "name": "Inquiry & Research",
+          "showName": false
+        },
+        {
+          "name": "Understanding Concepts",
+          "showName": false
+        },
+        {
+          "name": "Perspectives & Significance",
+          "showName": false
+        },
+        {
+          "name": "Next Steps",
+          "showName": false
+        }
+      ],
+      "Physical and Health Education": [
+        {
+          "name": "General",
+          "showName": false
+        },
+        {
+          "name": "Physical Literacy",
+          "showName": false
+        },
+        {
+          "name": "Healthy & Active Living",
+          "showName": false
+        },
+        {
+          "name": "Teamwork & Fair Play",
+          "showName": false
+        },
+        {
+          "name": "Next Steps",
+          "showName": false
+        }
+      ],
+      "Arts Education": [
+        {
+          "name": "General",
+          "showName": false
+        },
+        {
+          "name": "Creating & Exploring",
+          "showName": false
+        },
+        {
+          "name": "Reflecting & Responding",
+          "showName": false
+        },
+        {
+          "name": "Next Steps",
+          "showName": false
+        }
+      ],
+      "Applied Design, Skills and Technologies": [
+        {
+          "name": "General",
+          "showName": false
+        },
+        {
+          "name": "Design Process",
+          "showName": false
+        },
+        {
+          "name": "Skills & Collaboration",
+          "showName": false
+        },
+        {
+          "name": "Next Steps",
+          "showName": false
+        }
+      ],
+      "Career Education": [
+        {
+          "name": "General",
+          "showName": false
+        },
+        {
+          "name": "Personal Development",
+          "showName": false
+        },
+        {
+          "name": "Connections & Community",
+          "showName": false
+        },
+        {
+          "name": "Next Steps",
+          "showName": false
+        }
+      ]
+    },
+    "Term 3": {
+      "Core Competencies": [
+        {
+          "name": "General",
+          "showName": false
+        }
+      ],
+      "English Language Arts": [
+        {
+          "name": "General",
+          "showName": false
+        },
+        {
+          "name": "Reading",
+          "showName": true
+        },
+        {
+          "name": "Writing",
+          "showName": true
+        },
+        {
+          "name": "Oral Language",
+          "showName": true
+        },
+        {
+          "name": "Next Steps",
+          "showName": true
+        }
+      ],
+      "Mathematics": [
+        {
+          "name": "General",
+          "showName": false
+        },
+        {
+          "name": "Number Sense",
+          "showName": false
+        },
+        {
+          "name": "Computation",
+          "showName": false
+        },
+        {
+          "name": "Patterns & Algebra",
+          "showName": false
+        },
+        {
+          "name": "Measurement & Geometry",
+          "showName": false
+        },
+        {
+          "name": "Data & Financial Literacy",
+          "showName": false
+        },
+        {
+          "name": "Next Steps",
+          "showName": false
+        }
+      ],
+      "Science": [
+        {
+          "name": "General",
+          "showName": false
+        },
+        {
+          "name": "Questioning & Investigating",
+          "showName": false
+        },
+        {
+          "name": "Scientific Understanding",
+          "showName": false
+        },
+        {
+          "name": "Communicating & Applying",
+          "showName": false
+        },
+        {
+          "name": "Next Steps",
+          "showName": false
+        }
+      ],
+      "Social Studies": [
+        {
+          "name": "General",
+          "showName": false
+        },
+        {
+          "name": "Inquiry & Research",
+          "showName": false
+        },
+        {
+          "name": "Understanding Concepts",
+          "showName": false
+        },
+        {
+          "name": "Perspectives & Significance",
+          "showName": false
+        },
+        {
+          "name": "Next Steps",
+          "showName": false
+        }
+      ],
+      "Physical and Health Education": [
+        {
+          "name": "General",
+          "showName": false
+        },
+        {
+          "name": "Physical Literacy",
+          "showName": false
+        },
+        {
+          "name": "Healthy & Active Living",
+          "showName": false
+        },
+        {
+          "name": "Teamwork & Fair Play",
+          "showName": false
+        },
+        {
+          "name": "Next Steps",
+          "showName": false
+        }
+      ],
+      "Arts Education": [
+        {
+          "name": "General",
+          "showName": false
+        },
+        {
+          "name": "Creating & Exploring",
+          "showName": false
+        },
+        {
+          "name": "Reflecting & Responding",
+          "showName": false
+        },
+        {
+          "name": "Next Steps",
+          "showName": false
+        }
+      ],
+      "Applied Design, Skills and Technologies": [
+        {
+          "name": "General",
+          "showName": false
+        },
+        {
+          "name": "Design Process",
+          "showName": false
+        },
+        {
+          "name": "Skills & Collaboration",
+          "showName": false
+        },
+        {
+          "name": "Next Steps",
+          "showName": false
+        }
+      ],
+      "Career Education": [
+        {
+          "name": "General",
+          "showName": false
+        },
+        {
+          "name": "Personal Development",
+          "showName": false
+        },
+        {
+          "name": "Connections & Community",
+          "showName": false
+        },
+        {
+          "name": "Next Steps",
+          "showName": false
+        }
+      ]
+    }
+  },
+  "topicComments": {
+    "Term 1": {
+      "English Language Arts": {
+        "General": {
+          "Extending": {
+            "All Grades": [
+              "{N} has demonstrated an in-depth understanding of the learning standards in English Language Arts this term and consistently applies {o} learning in new and creative ways.",
+              "{P} approaches English Language Arts with curiosity and confidence, often extending {o} thinking beyond the lesson."
+            ]
+          },
+          "Proficient": {
+            "All Grades": [
+              "{N} has demonstrated a complete understanding of the learning standards in English Language Arts this term.",
+              "{P} participates fully in English Language Arts and applies {o} skills with growing independence."
+            ]
+          },
+          "Developing": {
+            "All Grades": [
+              "{N} has demonstrated a partial understanding of the learning standards in English Language Arts this term and is making steady progress.",
+              "{P} is building {o} skills in English Language Arts and benefits from continued practice and support."
+            ]
+          },
+          "Emerging": {
+            "All Grades": [
+              "{N} has demonstrated an initial understanding of the learning standards in English Language Arts this term.",
+              "{P} is beginning to develop {o} skills in English Language Arts and benefits from regular check-ins and one-on-one support."
+            ]
+          }
+        }
+      },
+      "Mathematics": {
+        "General": {
+          "Extending": {
+            "All Grades": [
+              "{N} has demonstrated an in-depth understanding of the learning standards in Mathematics this term and consistently applies {o} learning in new and creative ways.",
+              "{P} approaches Mathematics with curiosity and confidence, often extending {o} thinking beyond the lesson."
+            ]
+          },
+          "Proficient": {
+            "All Grades": [
+              "{N} has demonstrated a complete understanding of the learning standards in Mathematics this term.",
+              "{P} participates fully in Mathematics and applies {o} skills with growing independence."
+            ]
+          },
+          "Developing": {
+            "All Grades": [
+              "{N} has demonstrated a partial understanding of the learning standards in Mathematics this term and is making steady progress.",
+              "{P} is building {o} skills in Mathematics and benefits from continued practice and support."
+            ]
+          },
+          "Emerging": {
+            "All Grades": [
+              "{N} has demonstrated an initial understanding of the learning standards in Mathematics this term.",
+              "{P} is beginning to develop {o} skills in Mathematics and benefits from regular check-ins and one-on-one support."
+            ]
+          }
+        }
+      },
+      "Science": {
+        "General": {
+          "Extending": {
+            "All Grades": [
+              "{N} has demonstrated an in-depth understanding of the learning standards in Science this term and consistently applies {o} learning in new and creative ways.",
+              "{P} approaches Science with curiosity and confidence, often extending {o} thinking beyond the lesson."
+            ]
+          },
+          "Proficient": {
+            "All Grades": [
+              "{N} has demonstrated a complete understanding of the learning standards in Science this term.",
+              "{P} participates fully in Science and applies {o} skills with growing independence."
+            ]
+          },
+          "Developing": {
+            "All Grades": [
+              "{N} has demonstrated a partial understanding of the learning standards in Science this term and is making steady progress.",
+              "{P} is building {o} skills in Science and benefits from continued practice and support."
+            ]
+          },
+          "Emerging": {
+            "All Grades": [
+              "{N} has demonstrated an initial understanding of the learning standards in Science this term.",
+              "{P} is beginning to develop {o} skills in Science and benefits from regular check-ins and one-on-one support."
+            ]
+          }
+        }
+      },
+      "Social Studies": {
+        "General": {
+          "Extending": {
+            "All Grades": [
+              "{N} has demonstrated an in-depth understanding of the learning standards in Social Studies this term and consistently applies {o} learning in new and creative ways.",
+              "{P} approaches Social Studies with curiosity and confidence, often extending {o} thinking beyond the lesson."
+            ]
+          },
+          "Proficient": {
+            "All Grades": [
+              "{N} has demonstrated a complete understanding of the learning standards in Social Studies this term.",
+              "{P} participates fully in Social Studies and applies {o} skills with growing independence."
+            ]
+          },
+          "Developing": {
+            "All Grades": [
+              "{N} has demonstrated a partial understanding of the learning standards in Social Studies this term and is making steady progress.",
+              "{P} is building {o} skills in Social Studies and benefits from continued practice and support."
+            ]
+          },
+          "Emerging": {
+            "All Grades": [
+              "{N} has demonstrated an initial understanding of the learning standards in Social Studies this term.",
+              "{P} is beginning to develop {o} skills in Social Studies and benefits from regular check-ins and one-on-one support."
+            ]
+          }
+        }
+      },
+      "Physical and Health Education": {
+        "General": {
+          "Extending": {
+            "All Grades": [
+              "{N} has demonstrated an in-depth understanding of the learning standards in Physical and Health Education this term and consistently applies {o} learning in new and creative ways.",
+              "{P} approaches Physical and Health Education with curiosity and confidence, often extending {o} thinking beyond the lesson."
+            ]
+          },
+          "Proficient": {
+            "All Grades": [
+              "{N} has demonstrated a complete understanding of the learning standards in Physical and Health Education this term.",
+              "{P} participates fully in Physical and Health Education and applies {o} skills with growing independence."
+            ]
+          },
+          "Developing": {
+            "All Grades": [
+              "{N} has demonstrated a partial understanding of the learning standards in Physical and Health Education this term and is making steady progress.",
+              "{P} is building {o} skills in Physical and Health Education and benefits from continued practice and support."
+            ]
+          },
+          "Emerging": {
+            "All Grades": [
+              "{N} has demonstrated an initial understanding of the learning standards in Physical and Health Education this term.",
+              "{P} is beginning to develop {o} skills in Physical and Health Education and benefits from regular check-ins and one-on-one support."
+            ]
+          }
+        }
+      },
+      "Arts Education": {
+        "General": {
+          "Extending": {
+            "All Grades": [
+              "{N} has demonstrated an in-depth understanding of the learning standards in Arts Education this term and consistently applies {o} learning in new and creative ways.",
+              "{P} approaches Arts Education with curiosity and confidence, often extending {o} thinking beyond the lesson."
+            ]
+          },
+          "Proficient": {
+            "All Grades": [
+              "{N} has demonstrated a complete understanding of the learning standards in Arts Education this term.",
+              "{P} participates fully in Arts Education and applies {o} skills with growing independence."
+            ]
+          },
+          "Developing": {
+            "All Grades": [
+              "{N} has demonstrated a partial understanding of the learning standards in Arts Education this term and is making steady progress.",
+              "{P} is building {o} skills in Arts Education and benefits from continued practice and support."
+            ]
+          },
+          "Emerging": {
+            "All Grades": [
+              "{N} has demonstrated an initial understanding of the learning standards in Arts Education this term.",
+              "{P} is beginning to develop {o} skills in Arts Education and benefits from regular check-ins and one-on-one support."
+            ]
+          }
+        }
+      },
+      "Applied Design, Skills and Technologies": {
+        "General": {
+          "Extending": {
+            "All Grades": [
+              "{N} has demonstrated an in-depth understanding of the learning standards in Applied Design, Skills and Technologies this term and consistently applies {o} learning in new and creative ways.",
+              "{P} approaches Applied Design, Skills and Technologies with curiosity and confidence, often extending {o} thinking beyond the lesson."
+            ]
+          },
+          "Proficient": {
+            "All Grades": [
+              "{N} has demonstrated a complete understanding of the learning standards in Applied Design, Skills and Technologies this term.",
+              "{P} participates fully in Applied Design, Skills and Technologies and applies {o} skills with growing independence."
+            ]
+          },
+          "Developing": {
+            "All Grades": [
+              "{N} has demonstrated a partial understanding of the learning standards in Applied Design, Skills and Technologies this term and is making steady progress.",
+              "{P} is building {o} skills in Applied Design, Skills and Technologies and benefits from continued practice and support."
+            ]
+          },
+          "Emerging": {
+            "All Grades": [
+              "{N} has demonstrated an initial understanding of the learning standards in Applied Design, Skills and Technologies this term.",
+              "{P} is beginning to develop {o} skills in Applied Design, Skills and Technologies and benefits from regular check-ins and one-on-one support."
+            ]
+          }
+        }
+      },
+      "Career Education": {
+        "General": {
+          "Extending": {
+            "All Grades": [
+              "{N} has demonstrated an in-depth understanding of the learning standards in Career Education this term and consistently applies {o} learning in new and creative ways.",
+              "{P} approaches Career Education with curiosity and confidence, often extending {o} thinking beyond the lesson."
+            ]
+          },
+          "Proficient": {
+            "All Grades": [
+              "{N} has demonstrated a complete understanding of the learning standards in Career Education this term.",
+              "{P} participates fully in Career Education and applies {o} skills with growing independence."
+            ]
+          },
+          "Developing": {
+            "All Grades": [
+              "{N} has demonstrated a partial understanding of the learning standards in Career Education this term and is making steady progress.",
+              "{P} is building {o} skills in Career Education and benefits from continued practice and support."
+            ]
+          },
+          "Emerging": {
+            "All Grades": [
+              "{N} has demonstrated an initial understanding of the learning standards in Career Education this term.",
+              "{P} is beginning to develop {o} skills in Career Education and benefits from regular check-ins and one-on-one support."
+            ]
+          }
+        }
+      }
+    },
+    "Term 2": {
+      "English Language Arts": {
+        "General": {
+          "Extending": {
+            "All Grades": [
+              "{N} has demonstrated an in-depth understanding of the learning standards in English Language Arts this term and consistently applies {o} learning in new and creative ways.",
+              "{P} approaches English Language Arts with curiosity and confidence, often extending {o} thinking beyond the lesson."
+            ]
+          },
+          "Proficient": {
+            "All Grades": [
+              "{N} has demonstrated a complete understanding of the learning standards in English Language Arts this term.",
+              "{P} participates fully in English Language Arts and applies {o} skills with growing independence."
+            ]
+          },
+          "Developing": {
+            "All Grades": [
+              "{N} has demonstrated a partial understanding of the learning standards in English Language Arts this term and is making steady progress.",
+              "{P} is building {o} skills in English Language Arts and benefits from continued practice and support."
+            ]
+          },
+          "Emerging": {
+            "All Grades": [
+              "{N} has demonstrated an initial understanding of the learning standards in English Language Arts this term.",
+              "{P} is beginning to develop {o} skills in English Language Arts and benefits from regular check-ins and one-on-one support."
+            ]
+          }
+        }
+      },
+      "Mathematics": {
+        "General": {
+          "Extending": {
+            "All Grades": [
+              "{N} has demonstrated an in-depth understanding of the learning standards in Mathematics this term and consistently applies {o} learning in new and creative ways.",
+              "{P} approaches Mathematics with curiosity and confidence, often extending {o} thinking beyond the lesson."
+            ]
+          },
+          "Proficient": {
+            "All Grades": [
+              "{N} has demonstrated a complete understanding of the learning standards in Mathematics this term.",
+              "{P} participates fully in Mathematics and applies {o} skills with growing independence."
+            ]
+          },
+          "Developing": {
+            "All Grades": [
+              "{N} has demonstrated a partial understanding of the learning standards in Mathematics this term and is making steady progress.",
+              "{P} is building {o} skills in Mathematics and benefits from continued practice and support."
+            ]
+          },
+          "Emerging": {
+            "All Grades": [
+              "{N} has demonstrated an initial understanding of the learning standards in Mathematics this term.",
+              "{P} is beginning to develop {o} skills in Mathematics and benefits from regular check-ins and one-on-one support."
+            ]
+          }
+        }
+      },
+      "Science": {
+        "General": {
+          "Extending": {
+            "All Grades": [
+              "{N} has demonstrated an in-depth understanding of the learning standards in Science this term and consistently applies {o} learning in new and creative ways.",
+              "{P} approaches Science with curiosity and confidence, often extending {o} thinking beyond the lesson."
+            ]
+          },
+          "Proficient": {
+            "All Grades": [
+              "{N} has demonstrated a complete understanding of the learning standards in Science this term.",
+              "{P} participates fully in Science and applies {o} skills with growing independence."
+            ]
+          },
+          "Developing": {
+            "All Grades": [
+              "{N} has demonstrated a partial understanding of the learning standards in Science this term and is making steady progress.",
+              "{P} is building {o} skills in Science and benefits from continued practice and support."
+            ]
+          },
+          "Emerging": {
+            "All Grades": [
+              "{N} has demonstrated an initial understanding of the learning standards in Science this term.",
+              "{P} is beginning to develop {o} skills in Science and benefits from regular check-ins and one-on-one support."
+            ]
+          }
+        }
+      },
+      "Social Studies": {
+        "General": {
+          "Extending": {
+            "All Grades": [
+              "{N} has demonstrated an in-depth understanding of the learning standards in Social Studies this term and consistently applies {o} learning in new and creative ways.",
+              "{P} approaches Social Studies with curiosity and confidence, often extending {o} thinking beyond the lesson."
+            ]
+          },
+          "Proficient": {
+            "All Grades": [
+              "{N} has demonstrated a complete understanding of the learning standards in Social Studies this term.",
+              "{P} participates fully in Social Studies and applies {o} skills with growing independence."
+            ]
+          },
+          "Developing": {
+            "All Grades": [
+              "{N} has demonstrated a partial understanding of the learning standards in Social Studies this term and is making steady progress.",
+              "{P} is building {o} skills in Social Studies and benefits from continued practice and support."
+            ]
+          },
+          "Emerging": {
+            "All Grades": [
+              "{N} has demonstrated an initial understanding of the learning standards in Social Studies this term.",
+              "{P} is beginning to develop {o} skills in Social Studies and benefits from regular check-ins and one-on-one support."
+            ]
+          }
+        }
+      },
+      "Physical and Health Education": {
+        "General": {
+          "Extending": {
+            "All Grades": [
+              "{N} has demonstrated an in-depth understanding of the learning standards in Physical and Health Education this term and consistently applies {o} learning in new and creative ways.",
+              "{P} approaches Physical and Health Education with curiosity and confidence, often extending {o} thinking beyond the lesson."
+            ]
+          },
+          "Proficient": {
+            "All Grades": [
+              "{N} has demonstrated a complete understanding of the learning standards in Physical and Health Education this term.",
+              "{P} participates fully in Physical and Health Education and applies {o} skills with growing independence."
+            ]
+          },
+          "Developing": {
+            "All Grades": [
+              "{N} has demonstrated a partial understanding of the learning standards in Physical and Health Education this term and is making steady progress.",
+              "{P} is building {o} skills in Physical and Health Education and benefits from continued practice and support."
+            ]
+          },
+          "Emerging": {
+            "All Grades": [
+              "{N} has demonstrated an initial understanding of the learning standards in Physical and Health Education this term.",
+              "{P} is beginning to develop {o} skills in Physical and Health Education and benefits from regular check-ins and one-on-one support."
+            ]
+          }
+        }
+      },
+      "Arts Education": {
+        "General": {
+          "Extending": {
+            "All Grades": [
+              "{N} has demonstrated an in-depth understanding of the learning standards in Arts Education this term and consistently applies {o} learning in new and creative ways.",
+              "{P} approaches Arts Education with curiosity and confidence, often extending {o} thinking beyond the lesson."
+            ]
+          },
+          "Proficient": {
+            "All Grades": [
+              "{N} has demonstrated a complete understanding of the learning standards in Arts Education this term.",
+              "{P} participates fully in Arts Education and applies {o} skills with growing independence."
+            ]
+          },
+          "Developing": {
+            "All Grades": [
+              "{N} has demonstrated a partial understanding of the learning standards in Arts Education this term and is making steady progress.",
+              "{P} is building {o} skills in Arts Education and benefits from continued practice and support."
+            ]
+          },
+          "Emerging": {
+            "All Grades": [
+              "{N} has demonstrated an initial understanding of the learning standards in Arts Education this term.",
+              "{P} is beginning to develop {o} skills in Arts Education and benefits from regular check-ins and one-on-one support."
+            ]
+          }
+        }
+      },
+      "Applied Design, Skills and Technologies": {
+        "General": {
+          "Extending": {
+            "All Grades": [
+              "{N} has demonstrated an in-depth understanding of the learning standards in Applied Design, Skills and Technologies this term and consistently applies {o} learning in new and creative ways.",
+              "{P} approaches Applied Design, Skills and Technologies with curiosity and confidence, often extending {o} thinking beyond the lesson."
+            ]
+          },
+          "Proficient": {
+            "All Grades": [
+              "{N} has demonstrated a complete understanding of the learning standards in Applied Design, Skills and Technologies this term.",
+              "{P} participates fully in Applied Design, Skills and Technologies and applies {o} skills with growing independence."
+            ]
+          },
+          "Developing": {
+            "All Grades": [
+              "{N} has demonstrated a partial understanding of the learning standards in Applied Design, Skills and Technologies this term and is making steady progress.",
+              "{P} is building {o} skills in Applied Design, Skills and Technologies and benefits from continued practice and support."
+            ]
+          },
+          "Emerging": {
+            "All Grades": [
+              "{N} has demonstrated an initial understanding of the learning standards in Applied Design, Skills and Technologies this term.",
+              "{P} is beginning to develop {o} skills in Applied Design, Skills and Technologies and benefits from regular check-ins and one-on-one support."
+            ]
+          }
+        }
+      },
+      "Career Education": {
+        "General": {
+          "Extending": {
+            "All Grades": [
+              "{N} has demonstrated an in-depth understanding of the learning standards in Career Education this term and consistently applies {o} learning in new and creative ways.",
+              "{P} approaches Career Education with curiosity and confidence, often extending {o} thinking beyond the lesson."
+            ]
+          },
+          "Proficient": {
+            "All Grades": [
+              "{N} has demonstrated a complete understanding of the learning standards in Career Education this term.",
+              "{P} participates fully in Career Education and applies {o} skills with growing independence."
+            ]
+          },
+          "Developing": {
+            "All Grades": [
+              "{N} has demonstrated a partial understanding of the learning standards in Career Education this term and is making steady progress.",
+              "{P} is building {o} skills in Career Education and benefits from continued practice and support."
+            ]
+          },
+          "Emerging": {
+            "All Grades": [
+              "{N} has demonstrated an initial understanding of the learning standards in Career Education this term.",
+              "{P} is beginning to develop {o} skills in Career Education and benefits from regular check-ins and one-on-one support."
+            ]
+          }
+        }
+      }
+    },
+    "Term 3": {
+      "English Language Arts": {
+        "General": {
+          "Extending": {
+            "All Grades": [
+              "{N} has demonstrated an in-depth understanding of the learning standards in English Language Arts this term and consistently applies {o} learning in new and creative ways.",
+              "{P} approaches English Language Arts with curiosity and confidence, often extending {o} thinking beyond the lesson."
+            ]
+          },
+          "Proficient": {
+            "All Grades": [
+              "{N} has demonstrated a complete understanding of the learning standards in English Language Arts this term.",
+              "{P} participates fully in English Language Arts and applies {o} skills with growing independence."
+            ]
+          },
+          "Developing": {
+            "All Grades": [
+              "{N} has demonstrated a partial understanding of the learning standards in English Language Arts this term and is making steady progress.",
+              "{P} is building {o} skills in English Language Arts and benefits from continued practice and support."
+            ]
+          },
+          "Emerging": {
+            "All Grades": [
+              "{N} has demonstrated an initial understanding of the learning standards in English Language Arts this term.",
+              "{P} is beginning to develop {o} skills in English Language Arts and benefits from regular check-ins and one-on-one support."
+            ]
+          }
+        }
+      },
+      "Mathematics": {
+        "General": {
+          "Extending": {
+            "All Grades": [
+              "{N} has demonstrated an in-depth understanding of the learning standards in Mathematics this term and consistently applies {o} learning in new and creative ways.",
+              "{P} approaches Mathematics with curiosity and confidence, often extending {o} thinking beyond the lesson."
+            ]
+          },
+          "Proficient": {
+            "All Grades": [
+              "{N} has demonstrated a complete understanding of the learning standards in Mathematics this term.",
+              "{P} participates fully in Mathematics and applies {o} skills with growing independence."
+            ]
+          },
+          "Developing": {
+            "All Grades": [
+              "{N} has demonstrated a partial understanding of the learning standards in Mathematics this term and is making steady progress.",
+              "{P} is building {o} skills in Mathematics and benefits from continued practice and support."
+            ]
+          },
+          "Emerging": {
+            "All Grades": [
+              "{N} has demonstrated an initial understanding of the learning standards in Mathematics this term.",
+              "{P} is beginning to develop {o} skills in Mathematics and benefits from regular check-ins and one-on-one support."
+            ]
+          }
+        }
+      },
+      "Science": {
+        "General": {
+          "Extending": {
+            "All Grades": [
+              "{N} has demonstrated an in-depth understanding of the learning standards in Science this term and consistently applies {o} learning in new and creative ways.",
+              "{P} approaches Science with curiosity and confidence, often extending {o} thinking beyond the lesson."
+            ]
+          },
+          "Proficient": {
+            "All Grades": [
+              "{N} has demonstrated a complete understanding of the learning standards in Science this term.",
+              "{P} participates fully in Science and applies {o} skills with growing independence."
+            ]
+          },
+          "Developing": {
+            "All Grades": [
+              "{N} has demonstrated a partial understanding of the learning standards in Science this term and is making steady progress.",
+              "{P} is building {o} skills in Science and benefits from continued practice and support."
+            ]
+          },
+          "Emerging": {
+            "All Grades": [
+              "{N} has demonstrated an initial understanding of the learning standards in Science this term.",
+              "{P} is beginning to develop {o} skills in Science and benefits from regular check-ins and one-on-one support."
+            ]
+          }
+        }
+      },
+      "Social Studies": {
+        "General": {
+          "Extending": {
+            "All Grades": [
+              "{N} has demonstrated an in-depth understanding of the learning standards in Social Studies this term and consistently applies {o} learning in new and creative ways.",
+              "{P} approaches Social Studies with curiosity and confidence, often extending {o} thinking beyond the lesson."
+            ]
+          },
+          "Proficient": {
+            "All Grades": [
+              "{N} has demonstrated a complete understanding of the learning standards in Social Studies this term.",
+              "{P} participates fully in Social Studies and applies {o} skills with growing independence."
+            ]
+          },
+          "Developing": {
+            "All Grades": [
+              "{N} has demonstrated a partial understanding of the learning standards in Social Studies this term and is making steady progress.",
+              "{P} is building {o} skills in Social Studies and benefits from continued practice and support."
+            ]
+          },
+          "Emerging": {
+            "All Grades": [
+              "{N} has demonstrated an initial understanding of the learning standards in Social Studies this term.",
+              "{P} is beginning to develop {o} skills in Social Studies and benefits from regular check-ins and one-on-one support."
+            ]
+          }
+        }
+      },
+      "Physical and Health Education": {
+        "General": {
+          "Extending": {
+            "All Grades": [
+              "{N} has demonstrated an in-depth understanding of the learning standards in Physical and Health Education this term and consistently applies {o} learning in new and creative ways.",
+              "{P} approaches Physical and Health Education with curiosity and confidence, often extending {o} thinking beyond the lesson."
+            ]
+          },
+          "Proficient": {
+            "All Grades": [
+              "{N} has demonstrated a complete understanding of the learning standards in Physical and Health Education this term.",
+              "{P} participates fully in Physical and Health Education and applies {o} skills with growing independence."
+            ]
+          },
+          "Developing": {
+            "All Grades": [
+              "{N} has demonstrated a partial understanding of the learning standards in Physical and Health Education this term and is making steady progress.",
+              "{P} is building {o} skills in Physical and Health Education and benefits from continued practice and support."
+            ]
+          },
+          "Emerging": {
+            "All Grades": [
+              "{N} has demonstrated an initial understanding of the learning standards in Physical and Health Education this term.",
+              "{P} is beginning to develop {o} skills in Physical and Health Education and benefits from regular check-ins and one-on-one support."
+            ]
+          }
+        }
+      },
+      "Arts Education": {
+        "General": {
+          "Extending": {
+            "All Grades": [
+              "{N} has demonstrated an in-depth understanding of the learning standards in Arts Education this term and consistently applies {o} learning in new and creative ways.",
+              "{P} approaches Arts Education with curiosity and confidence, often extending {o} thinking beyond the lesson."
+            ]
+          },
+          "Proficient": {
+            "All Grades": [
+              "{N} has demonstrated a complete understanding of the learning standards in Arts Education this term.",
+              "{P} participates fully in Arts Education and applies {o} skills with growing independence."
+            ]
+          },
+          "Developing": {
+            "All Grades": [
+              "{N} has demonstrated a partial understanding of the learning standards in Arts Education this term and is making steady progress.",
+              "{P} is building {o} skills in Arts Education and benefits from continued practice and support."
+            ]
+          },
+          "Emerging": {
+            "All Grades": [
+              "{N} has demonstrated an initial understanding of the learning standards in Arts Education this term.",
+              "{P} is beginning to develop {o} skills in Arts Education and benefits from regular check-ins and one-on-one support."
+            ]
+          }
+        }
+      },
+      "Applied Design, Skills and Technologies": {
+        "General": {
+          "Extending": {
+            "All Grades": [
+              "{N} has demonstrated an in-depth understanding of the learning standards in Applied Design, Skills and Technologies this term and consistently applies {o} learning in new and creative ways.",
+              "{P} approaches Applied Design, Skills and Technologies with curiosity and confidence, often extending {o} thinking beyond the lesson."
+            ]
+          },
+          "Proficient": {
+            "All Grades": [
+              "{N} has demonstrated a complete understanding of the learning standards in Applied Design, Skills and Technologies this term.",
+              "{P} participates fully in Applied Design, Skills and Technologies and applies {o} skills with growing independence."
+            ]
+          },
+          "Developing": {
+            "All Grades": [
+              "{N} has demonstrated a partial understanding of the learning standards in Applied Design, Skills and Technologies this term and is making steady progress.",
+              "{P} is building {o} skills in Applied Design, Skills and Technologies and benefits from continued practice and support."
+            ]
+          },
+          "Emerging": {
+            "All Grades": [
+              "{N} has demonstrated an initial understanding of the learning standards in Applied Design, Skills and Technologies this term.",
+              "{P} is beginning to develop {o} skills in Applied Design, Skills and Technologies and benefits from regular check-ins and one-on-one support."
+            ]
+          }
+        }
+      },
+      "Career Education": {
+        "General": {
+          "Extending": {
+            "All Grades": [
+              "{N} has demonstrated an in-depth understanding of the learning standards in Career Education this term and consistently applies {o} learning in new and creative ways.",
+              "{P} approaches Career Education with curiosity and confidence, often extending {o} thinking beyond the lesson."
+            ]
+          },
+          "Proficient": {
+            "All Grades": [
+              "{N} has demonstrated a complete understanding of the learning standards in Career Education this term.",
+              "{P} participates fully in Career Education and applies {o} skills with growing independence."
+            ]
+          },
+          "Developing": {
+            "All Grades": [
+              "{N} has demonstrated a partial understanding of the learning standards in Career Education this term and is making steady progress.",
+              "{P} is building {o} skills in Career Education and benefits from continued practice and support."
+            ]
+          },
+          "Emerging": {
+            "All Grades": [
+              "{N} has demonstrated an initial understanding of the learning standards in Career Education this term.",
+              "{P} is beginning to develop {o} skills in Career Education and benefits from regular check-ins and one-on-one support."
+            ]
+          }
+        }
+      }
+    }
+  }
+}
